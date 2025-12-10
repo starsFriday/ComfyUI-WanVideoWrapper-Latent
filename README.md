@@ -1,4 +1,4 @@
-# ComfyUI-WanVideoWrappe-Latent
+# ComfyUI-WanVideoWrapper-Latent
 
 This project adds a “latent detail enhancement before VAE decode” node to WanVideoWrapper workflows. The node implements a multi-scale Laplacian pyramid directly in the spatial domain, isolates detail bands at different scales, builds adaptive energy masks, and smooths them across time so Wan video latents retain their metadata while gaining sharper structure with controlled noise.
 
